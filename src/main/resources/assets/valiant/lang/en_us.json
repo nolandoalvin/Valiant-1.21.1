@@ -1,0 +1,20 @@
+{
+  "creativetab.valiant.items": "Valiant Items",
+
+  "entity.valiant.shadowmage": "Shadow Mage",
+  "entity.valiant.shadowwarrior": "Shadow Warrior",
+
+  "item.valiant.commonmage_spawn_egg": "Mage Spawn Egg",
+  "entity.valiant.commonmage": "Mage",
+
+  "entity.valiant.clown": "Clown",
+  "item.valiant.clown_spawn_egg": "Clown Spawn Egg",
+
+  "entity.valiant.arcanezombie": "Arcane Zombie",
+  "item.valiant.arcanezombie_spawn_egg": "Arcane Zombie Spawn Egg",
+
+  "spell.valiant.shadowsarise": "Shadows Arise Spell",
+  "spell.valiant.shadowsarise.guide": "Call forth shadow mages and shadow warriors to your aid!"
+
+
+}
